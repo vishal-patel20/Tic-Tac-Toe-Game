@@ -24,7 +24,6 @@ CSS3 – Styling and layout
 
 JavaScript (ES6) – Game logic and interactivity
 
-(If React is used, replace above with React-related stack)
 
 🧩 Game Rules
 
